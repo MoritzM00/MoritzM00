@@ -3,7 +3,7 @@ I'm passionate about ML Engineering from complex data and ML pipelines to effici
 
 
 ### Projects
-- [Video-Based Fall Detection with Multimodal Large Language Models](https://github.com/MoritzM00/fall-detection-mllms): Master Thesis on MLLM Evaluation
+- [Video-Based Fall Detection with Multimodal Large Language Models](https://github.com/MoritzM00/fall-detection-mllm): Master Thesis on MLLM Evaluation
 - [Probabilistic Forecasting](https://github.com/MoritzM00/proba-forecasting): Timeseries Forecasting Challenge at KIT with focus on probabilistic forecasts using regression models.
 - [UTKFace Age Prediction](https://github.com/MoritzM00/AgePrediction-UTKFace): Predicting the Age from facial images using Deep CNNs.
 - [Light-weight Python Template](https://github.com/MoritzM00/python-template): For a demo, see [here](https://github.com/MoritzM00/python-template-demo)
